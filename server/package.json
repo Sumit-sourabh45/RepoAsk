@@ -1,0 +1,29 @@
+{
+  "name": "repoask-server",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx watch src/index.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "db:init": "tsx src/db/init.ts",
+    "eval": "NODE_PATH=./node_modules tsx ../eval/run.ts"
+  },
+  "dependencies": {
+    "@google/genai": "^3.7.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "pg": "^8.13.0",
+    "simple-git": "^3.27.0",
+    "typescript": "^5.6.0"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.7.0",
+    "@types/pg": "^8.11.10",
+    "tsx": "^4.19.0",
+    "vitest": "^2.1.0"
+  }
+}

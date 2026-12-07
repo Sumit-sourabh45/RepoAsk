@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="repoask-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1b3a2f" />
+      <stop offset="100%" stop-color="#0f211b" />
+    </linearGradient>
+    <linearGradient id="repoask-accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4ade9f" />
+      <stop offset="100%" stop-color="#258461" />
+    </linearGradient>
+  </defs>
+
+  <!-- Full-bleed rounded badge so the icon renders large in 16x16 browser tabs -->
+  <rect
+    x="1.5"
+    y="1.5"
+    width="61"
+    height="61"
+    rx="14"
+    fill="url(#repoask-bg)"
+    stroke="#34b886"
+    stroke-width="3"
+  />
+
+  <!-- Code / CLI prompt chevron ">" -->
+  <path
+    d="M12 20 L27 32 L12 44"
+    fill="none"
+    stroke="#ffffff"
+    stroke-width="6.5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- Bold "Ask" question mark "?" -->
+  <path
+    d="M33 22 C33 15.5, 49 15.5, 49 23 C49 28.5, 41 29.5, 41 35.5"
+    fill="none"
+    stroke="url(#repoask-accent)"
+    stroke-width="6.5"
+    stroke-linecap="round"
+  />
+  <circle cx="41" cy="46.5" r="4" fill="#4ade9f" />
+</svg>

@@ -1,0 +1,78 @@
+{
+  "repository": {
+    "url": "https://github.com/tj/commander.js",
+    "slug": "tj/commander.js"
+  },
+  "questions": [
+    {
+      "id": 1,
+      "question": "Where is the Command class defined and how are new sub-commands registered?",
+      "expectedFile": "lib/command.js",
+      "expectedSymbol": "command",
+      "description": "Sub-command registration and Command class implementation"
+    },
+    {
+      "id": 2,
+      "question": "How are command-line options configured and validated?",
+      "expectedFile": "lib/option.js",
+      "expectedSymbol": "Option",
+      "description": "Option class definition, flags, and default values"
+    },
+    {
+      "id": 3,
+      "question": "Where is the main parsing routine that handles process.argv and arguments?",
+      "expectedFile": "lib/command.js",
+      "expectedSymbol": "parse",
+      "description": "Main parse method processing process.argv"
+    },
+    {
+      "id": 4,
+      "question": "How are help texts, option lists, and usage information formatted?",
+      "expectedFile": "lib/help.js",
+      "expectedSymbol": "Help",
+      "description": "Help formatting class generating help text"
+    },
+    {
+      "id": 5,
+      "question": "Where are positional command arguments defined and validated?",
+      "expectedFile": "lib/argument.js",
+      "expectedSymbol": "Argument",
+      "description": "Positional command Argument class"
+    },
+    {
+      "id": 6,
+      "question": "How does the library suggest similar command names when a user mistypes a command?",
+      "expectedFile": "lib/suggestSimilar.js",
+      "expectedSymbol": "suggestSimilar",
+      "description": "Levenshtein / string similarity suggestion routine"
+    },
+    {
+      "id": 7,
+      "question": "How is an action handler callback attached to execute when a command matches?",
+      "expectedFile": "lib/command.js",
+      "expectedSymbol": "action",
+      "description": "Action handler registration method on Command"
+    },
+    {
+      "id": 8,
+      "question": "Where is the version flag and version number configuration implemented?",
+      "expectedFile": "lib/command.js",
+      "expectedSymbol": "version",
+      "description": "Version option handler"
+    },
+    {
+      "id": 9,
+      "question": "How are restricted option choices or predefined value lists enforced?",
+      "expectedFile": "lib/option.js",
+      "expectedSymbol": "choices",
+      "description": "Restricted choice validation on Option"
+    },
+    {
+      "id": 10,
+      "question": "Where are the primary library exports and default singleton instance defined?",
+      "expectedFile": "index.js",
+      "expectedSymbol": "program",
+      "description": "Top-level index entry point and exports"
+    }
+  ]
+}

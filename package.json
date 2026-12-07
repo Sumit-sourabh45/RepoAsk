@@ -1,0 +1,16 @@
+{
+  "name": "repoask",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "build": "npm run build --prefix server && npm run build --prefix client",
+    "build:render": "npm ci --prefix server --include=dev && npm ci --prefix client --include=dev && npm run build",
+    "start": "npm run start --prefix server",
+    "test": "npm test --prefix server",
+    "eval": "npm run eval --prefix server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.0"
+  }
+}
